@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10090b">
+<title>NIHAN Z69 | Gaming Panel</title>
+<style>
+:root{--bg:#090709;--panel:#171014;--panel2:#211318;--red:#ff3150;--red2:#a80d2a;--muted:#ad9ba1;--line:#46212b;--white:#fff5f6}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#45101d 0,transparent 34%),linear-gradient(145deg,#090709,#160b10 60%,#080708);color:var(--white);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;min-height:100vh}
+.wrap{max-width:1050px;margin:auto;padding:22px 16px 40px}.top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:22px}.brand{display:flex;align-items:center;gap:12px}.mark{width:48px;height:48px;border-radius:15px;background:linear-gradient(135deg,#ff536c,#8c0926);display:grid;place-items:center;font-weight:1000;font-size:20px;box-shadow:0 0 28px #ff315044}.brand h1{font-size:clamp(19px,4vw,27px);margin:0;letter-spacing:1.5px}.brand small{color:var(--muted);letter-spacing:2px}.status{border:1px solid #4b2630;background:#1a1014;border-radius:30px;padding:8px 12px;color:#ffc4cd;font-size:12px;white-space:nowrap}.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#51e69a;margin-right:7px;box-shadow:0 0 9px #51e69a}
+.hero{border:1px solid #632432;border-radius:22px;padding:26px;background:linear-gradient(110deg,#271017,#130d11 65%,#31101a);position:relative;overflow:hidden;box-shadow:0 15px 50px #0008}.hero:after{content:"Z69";position:absolute;right:15px;bottom:-36px;font-size:clamp(100px,22vw,190px);font-weight:1000;color:#ffffff08;line-height:1}.eyebrow{color:#ff8194;font-size:11px;letter-spacing:3px;font-weight:800}.hero h2{font-size:clamp(28px,6vw,48px);margin:7px 0 8px;line-height:1.08}.hero h2 span{color:var(--red)}.hero p{color:#c7afb5;max-width:600px;margin:0;line-height:1.6;font-size:14px}.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;position:relative;z-index:1}.btn{border:0;border-radius:11px;padding:11px 16px;font-weight:800;cursor:pointer;background:linear-gradient(135deg,#ff536c,#bd1234);color:white;box-shadow:0 7px 20px #ff315033}.btn.secondary{background:#26151b;border:1px solid #65303c;box-shadow:none;color:#f4dce1}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-top:17px}.card{background:linear-gradient(145deg,#1b1216,#100c0f);border:1px solid var(--line);border-radius:17px;padding:18px;box-shadow:0 10px 30px #0004}.card h3{margin:0 0 4px;font-size:16px}.sub{font-size:12px;color:var(--muted);margin:0 0 15px}.feature{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0;border-top:1px solid #38212a}.feature:first-of-type{border-top:0}.feature strong{font-size:14px}.feature small{display:block;color:var(--muted);font-size:11px;margin-top:3px}.switch{width:46px;height:26px;border-radius:30px;border:1px solid #63303c;background:#332027;padding:3px;cursor:pointer;flex:none}.switch:after{content:"";display:block;width:18px;height:18px;border-radius:50%;background:#9a7b83;transition:.2s}.switch[aria-checked="true"]{background:#a90e2d;border-color:#ff536c}.switch[aria-checked="true"]:after{transform:translateX(19px);background:white;box-shadow:0 0 9px #fff8}
+.range{margin:16px 0}.range-head{display:flex;justify-content:space-between;font-size:13px;margin-bottom:8px}.range output{color:#ff8194;font-weight:800}input[type=range]{width:100%;accent-color:var(--red)}
+select{width:100%;background:#100b0e;color:white;border:1px solid #57303a;border-radius:9px;padding:11px;margin-top:8px}.actions{display:flex;gap:10px;flex-wrap:wrap}.notice{margin-top:16px;border:1px solid #68402a;background:#21170f;color:#e9c9a5;border-radius:12px;padding:13px;font-size:12px;line-height:1.5}.footer{text-align:center;color:#88777d;font-size:11px;margin-top:22px;line-height:1.7}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.hero{padding:21px}.wrap{padding:16px 12px 30px}.status{font-size:10px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand"><div class="mark">N69</div><div><h1>NIHAN <span style="color:#ff536c">Z69</span></h1><small>GAMING DASHBOARD</small></div></div>
+    <div class="status"><span class="dot"></span> PANEL READY</div>
+  </header>
+  <section class="hero">
+    <div class="eyebrow">WELCOME BACK • PLAYER</div>
+    <h2>LEVEL UP YOUR<br><span>GAME SPACE.</span></h2>
+    <p>A clean gaming dashboard for your personal setup. Adjust the demo preferences, save your choices on this device, and make the panel yours.</p>
+    <div class="hero-actions">
+      <button class="btn" onclick="saveSettings()">SAVE SETTINGS</button>
+      <button class="btn secondary" onclick="resetSettings()">RESET PANEL</button>
+    </div>
+  </section>
+  <main class="grid">
+    <section class="card">
+      <h3>⚡ Quick Features</h3><p class="sub">Demo interface switches</p>
+      <div class="feature"><div><strong>Aim Assist Display</strong><small>Visual preference only</small></div><button class="switch" role="switch" aria-checked="false" aria-label="Aim Assist Display"></button></div>
+      <div class="feature"><div><strong>Headshot Focus</strong><small>Visual preference only</small></div><button class="switch" role="switch" aria-checked="false" aria-label="Headshot Focus"></button></div>
+      <div class="feature"><div><strong>Focus Mode</strong><small>Reduce dashboard distractions</small></div><button class="switch" role="switch" aria-checked="true" aria-label="Focus Mode"></button></div>
+      <div class="feature"><div><strong>Performance Theme</strong><small>Dark red interface</small></div><button class="switch" role="switch" aria-checked="true" aria-label="Performance Theme"></button></div>
+    </section>
+    <section class="card">
+      <h3>🎯 Sensitivity Setup</h3><p class="sub">Personal notes and demo sliders</p>
+      <div class="range"><div class="range-head"><label for="general">General</label><output id="generalVal">85</output></div><input id="general" type="range" min="0" max="100" value="85"></div>
+      <div class="range"><div class="range-head"><label for="redDot">Red Dot</label><output id="redDotVal">75</output></div><input id="redDot" type="range" min="0" max="100" value="75"></div>
+      <div class="range"><div class="range-head"><label for="scope">Scope</label><output id="scopeVal">65</output></div><input id="scope" type="range" min="0" max="100" value="65"></div>
+    </section>
+    <section class="card">
+      <h3>🖥️ Display Preferences</h3><p class="sub">Choose your preferred dashboard profile</p>
+      <label for="graphics">Graphics profile</label>
+      <select id="graphics"><option>Balanced</option><option>Smooth</option><option>High Detail</option></select>
+      <div class="range"><div class="range-head"><label for="brightness">Interface brightness</label><output id="brightnessVal">80</output></div><input id="brightness" type="range" min="20" max="100" value="80"></div>
+    </section>
+    <section class="card">
+      <h3>📌 Panel Information</h3><p class="sub">About this dashboard</p>
+      <div class="feature"><div><strong>Panel name</strong><small>NIHAN Z69 Gaming Panel</small></div></div>
+      <div class="feature"><div><strong>Version</strong><small>1.0 • Web dashboard</small></div></div>
+      <div class="feature"><div><strong>Storage</strong><small>Settings saved in this browser</small></div></div>
+      <div class="actions"><button class="btn secondary" onclick="showInfo()">ABOUT PANEL</button></div>
+    </section>
+  </main>
+  <div class="notice"><strong>Note:</strong> This is a visual dashboard only. Its switches and sliders do not modify Free Fire, provide cheats, change aim, or interact with game servers. Use the game's own settings for gameplay changes.</div>
+  <footer class="footer">© 2026 NIHAN Z69 • MADE FOR GAMING<br>Personal dashboard • Mobile friendly</footer>
+</div>
+<script>
+const switches=[...document.querySelectorAll('.switch')];
+switches.forEach((s,i)=>{s.addEventListener('click',()=>{s.setAttribute('aria-checked',s.getAttribute('aria-checked')!=='true')})});
+['general','redDot','scope','brightness'].forEach(id=>{const el=document.getElementById(id),out=document.getElementById(id+'Val');el.addEventListener('input',()=>out.value=el.value)});
+function saveSettings(){
+ const data={switches:switches.map(s=>s.getAttribute('aria-checked')),sliders:{},graphics:document.getElementById('graphics').value};
+ ['general','redDot','scope','brightness'].forEach(id=>data.sliders[id]=document.getElementById(id).value);
+ try{localStorage.setItem('nihanZ69Settings',JSON.stringify(data));alert('Settings saved on this device!')}catch(e){alert('Your browser could not save settings.')}
+}
+function resetSettings(){if(!confirm('Reset all panel settings?'))return;localStorage.removeItem('nihanZ69Settings');location.reload()}
+function showInfo(){alert('NIHAN Z69 Gaming Dashboard\\nA visual-only personal settings panel. It does not connect to or alter Free Fire.')}
+(function load(){try{const d=JSON.parse(localStorage.getItem('nihanZ69Settings')||'null');if(!d)return;switches.forEach((s,i)=>s.setAttribute('aria-checked',d.switches?.[i]??'false'));Object.entries(d.sliders||{}).forEach(([id,v])=>{const el=document.getElementById(id);if(el){el.value=v;document.getElementById(id+'Val').value=v}});if(d.graphics)document.getElementById('graphics').value=d.graphics}catch(e){}})();
+</script>
+</body>
+</html>
